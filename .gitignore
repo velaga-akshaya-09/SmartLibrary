@@ -1,0 +1,46 @@
+# Secrets & environment
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+kaggle.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+.vite/
+
+# ML artifacts, datasets & temp uploads
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.onnx
+data/raw/
+data/processed/
+chroma_data/
+mongo_data/
+tmp_uploads/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
